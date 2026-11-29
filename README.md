@@ -1,16 +1,18 @@
-## Hi there 👋
+![Banner](banner.webp)
+---
+# nayu
 
-<!--
-**gitNayu/gitNayu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Linux, open source, privacy, media tooling. I mostly write Python.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [**anilist-metadata**](https://github.com/gitNayu/anilist-metadata): AniList metadata for manga and light novels (epub, cbz, ComicInfo)
+
+## Stack
+
+Debian / Raspberry Pi (ARM64) · Python · FFmpeg · MKVToolNix
+
+## Contact
+
+[![ProtonMail](https://img.shields.io/badge/Proton%20Mail-8A2BE2?style=flat&logo=protonmail&logoColor=white)](mailto:mail.nayu@proton.me)
+[![guns.lol](https://img.shields.io/badge/guns.lol-8A2BE2?style=flat&logoColor=white)](https://guns.lol/epub)
