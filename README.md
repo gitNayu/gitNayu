@@ -6,7 +6,7 @@ Linux, open source, privacy, media tooling. I mostly write Python.
 
 ## Projects
 
-- [**anilist-metadata**](https://github.com/gitNayu/anilist-metadata): AniList metadata for manga and light novels (epub, cbz, ComicInfo)
+- [**anilist-book-metadata**](https://github.com/gitNayu/anilist-metadata): AniList metadata for manga and light novels (epub, cbz, ComicInfo)
 - [**crunchyroll-sdk**](https://github.com/gitNayu/crunchyroll-sdk): Unofficial Crunchyroll SDK; for integrating Crunchyroll's non-playback functionality
 
 ## Stack
